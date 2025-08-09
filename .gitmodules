@@ -1,3 +1,6 @@
 [submodule "ov_secondary"]
 	path = ov_secondary
 	url = https://github.com/hu-minghao/ov_secondary_reloc_backend.git
+[submodule "open_vins"]
+	path = open_vins
+	url = https://github.com/hu-minghao/openvins_reloc.git
